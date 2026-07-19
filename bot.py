@@ -814,7 +814,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         [InlineKeyboardButton("💡  How it works",   callback_data="cmd_help")],
     ])
     await update.message.reply_text(
-        "👋 Hi! I'm *Keke*, your handy all-in-one assistant!\n\n"
+        "👋 Hi! I'm *Split*, your handy all-in-one assistant!\n\n"
         "Right now, I can help you split restaurant bills fairly — equally or by individual orders, "
         "with shared items, GST, and service charge all handled for you. 🧾\n\n"
         "More useful tools are on the way. Stay tuned! 🛠️\n\n"
@@ -829,8 +829,8 @@ async def help_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         [InlineKeyboardButton("➗  Split a bill", callback_data="cmd_split")],
     ])
     await update.message.reply_text(
-        "💡 *How Keke works*\n\n"
-        "📸 *Scan receipt* — snap a photo of your receipt and Keke will read the items automatically. "
+        "💡 *How Split works*\n\n"
+        "📸 *Scan receipt* — snap a photo of your receipt and Split will read the items automatically. "
         "You can edit, add, or remove items before splitting.\n\n"
         "✏️ *Enter manually* — enter each person's name and their ordered items with prices. "
         "Optionally add shared items (e.g. a shared bottle of wine) split among specific people.",
@@ -860,8 +860,8 @@ async def button_help(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
         [InlineKeyboardButton("➗  Split a bill", callback_data="cmd_split")],
     ])
     await query.message.reply_text(
-        "💡 *How Keke works*\n\n"
-        "📸 *Scan receipt* — snap a photo of your receipt and Keke will read the items automatically. "
+        "💡 *How Split works*\n\n"
+        "📸 *Scan receipt* — snap a photo of your receipt and Split will read the items automatically. "
         "You can edit, add, or remove items before splitting.\n\n"
         "✏️ *Enter manually* — enter each person's name and their ordered items with prices. "
         "Optionally add shared items (e.g. a shared bottle of wine) split among specific people.",
@@ -1525,7 +1525,7 @@ async def split_start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int
         [InlineKeyboardButton("💡  How it works",   callback_data="cmd_help")],
     ])
     await update.message.reply_text(
-        "👋 Hi! I'm Keke, your handy all-in-one assistant!\n\n"
+        "👋 Hi! I'm Split, your handy all-in-one assistant!\n\n"
         "Right now, I can help you split restaurant bills fairly — equally or by individual orders, "
         "with shared items, GST, and service charge all handled for you. 🧾\n\n"
         "More useful tools are on the way. Stay tuned! 🛠️\n\n"
@@ -2218,7 +2218,7 @@ async def post_init(application: Application) -> None:
         BotCommand("manual",  "Enter bill manually"),
         BotCommand("restart", "Clear current session"),
         BotCommand("cancel",  "Cancel current session"),
-        BotCommand("help",    "How to use Keke"),
+        BotCommand("help",    "How to use Split"),
     ])
 
 
