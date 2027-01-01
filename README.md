@@ -4,7 +4,7 @@ A Telegram bot that splits restaurant bills fairly. Snap a photo of a receipt an
 
 ## Features
 
-- **Receipt scanning** — send a photo and the bot extracts line items, prices, and tax/service charge info using Gemini 2.5 Flash (via OpenRouter). Detected items can be edited, added to, or removed before splitting.
+- **Receipt scanning** — send a photo and the bot extracts line items, prices, and tax/service charge info using Gemini 3.5 Flash-Lite (via OpenRouter). Detected items can be edited, added to, or removed before splitting.
 - **Manual entry** — two modes:
   - **Equal split** — total bill ÷ number of people.
   - **Individual split** — each person's items and prices entered separately, with support for items shared between specific people.
@@ -26,7 +26,7 @@ A Telegram bot that splits restaurant bills fairly. Snap a photo of a receipt an
 ## Tech stack
 
 - [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) — bot framework, conversation handlers
-- [OpenRouter](https://openrouter.ai/) (`google/gemini-2.5-flash`) — receipt image parsing
+- [OpenRouter](https://openrouter.ai/) (`google/gemini-3.5-flash-lite`) — receipt image parsing
 - [FastAPI](https://fastapi.tiangolo.com/) — webhook endpoint for serverless deployment
 - [Pillow](https://python-pillow.org/) — image compression before sending to the AI
 - [Vercel](https://vercel.com/) — serverless hosting (webhook mode)

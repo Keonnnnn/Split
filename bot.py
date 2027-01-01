@@ -484,7 +484,7 @@ Return ONLY the raw JSON object. No explanation, no markdown."""
         for attempt in range(3):
             try:
                 response = await openrouter_client.chat.completions.create(
-                    model="google/gemini-2.5-flash",
+                    model="google/gemini-3.5-flash-lite",
                     max_tokens=4096,
                     response_format={"type": "json_object"},
                     messages=[{
